@@ -1,0 +1,31 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.container{
+  max-width: 1350px;
+  margin: auto;
+}
+.my-btn{
+  border-radius: 8px;
+  border: 1px solid#006A50;
+  color: #006A50;
+  background-color: white;
+  padding: 8px;
+}
+header{
+  background-color: yellow;
+}
+nav{
+  display: flex; 
+  justify-content: space-between; 
+  padding: 10px 0;
+}
+.link-parent{
+  display: flex;
+  gap: 20px;
+list-style: none;
+}
+.link-parent a{
+  text-decoration: none;
+}
